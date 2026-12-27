@@ -207,6 +207,14 @@ func main() {
 }
 ```
 
+## Integrations
+
+This section decribes the nix-converter integrations.
+
+### Emacs
+
+You can find a Transient interface for nix-converter in [this repository](https://github.com/theobori/nix-converter-transient).
+
 ## Contribute
 
 If you want to help the project, you can follow the guidelines in [CONTRIBUTING.md](./CONTRIBUTING.md).
